@@ -7,50 +7,35 @@
 
 
 </head>
-
+<link rel="stylesheet" href="style.css">
 <body>
 
     <div class="container">
-        <h2>Formulario de Contato</h2>
+
+    <div class="left">
+        <h1>Formulario completo</h1>
+        <p>
+        
+            <br><br>
+            
+        </p>
+    </div>
+
+    <div class="right">
+        <h2>Contato</h2>
+        <small>OBRIGATORIO</small>
 
         <form>
+            <input type="text" placeholder="nome" required maxlength="50">
+            <input type="email" placeholder="email" required maxlength="60">
+            <input type="tel" placeholder="Telefone" required maxlength="15">
+            <textarea rows="4" placeholder="Mesagem adicional" required maxlength="300"></textarea>
 
-            <input 
-                type="text" 
-                name="nome" 
-                placeholder="Nome completo"
-                required
-                maxlength="50"
-            >
-
-            <input 
-                type="email" 
-                name="email" 
-                placeholder="Seu email"
-                required
-                maxlength="60"
-            >
-
-            <input 
-                type="tel" 
-                name="telefone" 
-                placeholder="Telefone"
-                required
-                maxlength="15"
-            >
-
-            <textarea 
-                name="mensagem" 
-                rows="5" 
-                placeholder="Escreva sua mensagem..."
-                required
-                maxlength="300"
-            ></textarea>
-
-            <button type="submit">Enviar</button>
-
+            <button type="submit">SUBMIT</button>
         </form>
     </div>
+
+</div>
 
 </body>
 </html>
